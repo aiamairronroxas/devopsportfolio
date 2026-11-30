@@ -1,6 +1,6 @@
 # Aiam Airron Roxas | Portfolio
 
-Personal portfolio website of a Computer Engineering graduate (Magna Cum Laude), built with plain HTML, CSS, and JavaScript.
+Personal portfolio website of an entry-level Development Operations Engineer and Computer Engineering graduate (Magna Cum Laude), built with plain HTML, CSS, and JavaScript.
 
 **Live site:** https://aiamairronroxas.github.io/devopsportfolio
 
